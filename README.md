@@ -2,56 +2,56 @@
 
 ![chart](fund_chart.png)
 
-**Fund value: 82.50** (as of 2026-11-30, start = 100)
+**Fund value: 84.44** (as of 2026-12-02, start = 100)
 
 | Period | Return |
 |---|---|
-| 1 day | +2.56% |
-| 1 week | +3.56% |
-| 1 month | -5.55% |
-| Since start | -17.50% |
+| 1 day | -0.10% |
+| 1 week | +8.74% |
+| 1 month | -0.63% |
+| Since start | -15.56% |
 
 **Best 3 since start**
 
-- GILD: +21.04%
-- MA: +17.74%
-- AMZN: +2.92%
+- GILD: +20.92%
+- MA: +19.54%
+- HUM: +6.31%
 
 **Worst 3 since start**
 
-- CRDO: -43.32%
-- AMAT: -38.75%
-- STX: -36.47%
+- CRDO: -47.58%
+- AMAT: -37.92%
+- NVDA: -36.08%
 
 ## Revolut forecast vs actual
 
 Forecast snapshot from 2026-10-05. Horizon not stated by Revolut; assumed 12 months.
 
 - Fund promised: **+37.25%** in 12 months
-- Pro-rated for 56 days (capped at 12 months): +5.72%
-- Actual so far: **-17.50%**
+- Pro-rated for 58 days (capped at 12 months): +5.92%
+- Actual so far: **-15.56%**
 
 | Stock | Promised | Actual |
 |---|---|---|
-| GILD | +28.18% | +21.04% |
-| MA | +31.18% | +17.74% |
-| AMZN | +30.67% | +2.92% |
-| HUM | +48.65% | +2.45% |
-| CNH | +29.83% | -6.62% |
-| MSFT | +29.90% | -7.05% |
-| AVGO | +56.39% | -10.54% |
-| PLTR | +30.42% | -11.09% |
-| NU | +33.48% | -14.56% |
-| AFRM | +34.11% | -15.69% |
-| ORCL | +34.94% | -22.20% |
-| WDC | +48.84% | -27.17% |
-| COHR | +34.52% | -27.27% |
-| CIEN | +41.51% | -29.07% |
-| FIX | +28.46% | -32.63% |
-| FLEX | +29.57% | -35.53% |
-| NVDA | +56.21% | -36.14% |
-| STX | +56.29% | -36.47% |
-| AMAT | +33.81% | -38.75% |
-| CRDO | +28.09% | -43.32% |
+| GILD | +28.18% | +20.92% |
+| MA | +31.18% | +19.54% |
+| HUM | +48.65% | +6.31% |
+| AMZN | +30.67% | +4.32% |
+| PLTR | +30.42% | -3.52% |
+| AVGO | +56.39% | -5.43% |
+| MSFT | +29.90% | -9.48% |
+| CNH | +29.83% | -9.85% |
+| AFRM | +34.11% | -10.56% |
+| NU | +33.48% | -17.13% |
+| COHR | +34.52% | -21.62% |
+| CIEN | +41.51% | -23.97% |
+| WDC | +48.84% | -24.10% |
+| ORCL | +34.94% | -24.59% |
+| FIX | +28.46% | -26.63% |
+| FLEX | +29.57% | -31.19% |
+| STX | +56.29% | -32.62% |
+| NVDA | +56.21% | -36.08% |
+| AMAT | +33.81% | -37.92% |
+| CRDO | +28.09% | -47.58% |
 
 _Imaginary equal-weight buy-and-hold fund, not a real investment._
